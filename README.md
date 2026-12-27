@@ -1,5 +1,9 @@
 # Meridian Carry Trend — predicted-forex-week-01
 
+[![make.fun · predicted-forex-week-01](https://make.fun/badge/predicted-forex-week-01.svg)](https://make.fun/bounty/predicted-forex-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+[![rank](https://make.fun/badge/predicted-forex-week-01/yefan911/predicted-forex-week-20261227/rank.svg)](https://make.fun/bounty/predicted-forex-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+[![reward](https://make.fun/badge/predicted-forex-week-01/yefan911/predicted-forex-week-20261227/reward.svg)](https://make.fun/bounty/predicted-forex-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+
 Live paper-trading forex bot for the make.fun **predicted-forex-week-01**
 race on predicted.gg (five forex trading days ending 5:00 pm New York,
 Dec 28–31 2026 and Jan 4 2027; top 25 share $100; ranked by annualized
